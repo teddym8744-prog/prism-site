@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: prism-wisp
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ACCESS_USER
+        value: prism
+      - key: ACCESS_PASSWORD
+        generateValue: true

@@ -1,0 +1,20 @@
+{
+  "name": "prism-wisp-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=22.23.4 <23"
+  },
+  "dependencies": {
+    "@mercuryworkshop/bare-mux": "2.1.9",
+    "@mercuryworkshop/epoxy-tls": "file:vendor/mercuryworkshop-epoxy-tls-2.1.19-1-e5f13bb.tgz",
+    "@mercuryworkshop/epoxy-transport": "file:vendor/mercuryworkshop-epoxy-transport-2.1.28-epx.e5f13bb.tgz",
+    "@useinterstellar/scramjet": "1.1.0-fixed",
+    "express": "4.21.2"
+  }
+}
